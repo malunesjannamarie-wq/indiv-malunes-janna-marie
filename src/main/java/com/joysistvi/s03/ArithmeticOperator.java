@@ -1,4 +1,4 @@
-package com.joysistvi.s04;
+package com.joysistvi.s03;
 
 public class ArithmeticOperator {
 

@@ -1,4 +1,4 @@
-package com.joysistvi.s04.activity;
+package com.joysistvi.s03.activity;
 
 public class ExpensesCalculator_Activity {
     public static void main(String[] args) {

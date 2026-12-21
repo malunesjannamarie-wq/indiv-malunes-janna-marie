@@ -1,6 +1,11 @@
-package com.joysistvi.s20.actvity;
+package com.joysistvi.s20.activity;
 
-import java.sql.*;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
 
 public class Main {
     private static final String URL = "jdbc:mysql://localhost:3306/recording_studio_db";
